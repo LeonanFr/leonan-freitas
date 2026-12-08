@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Gabinete literário de Leonan Freitas: contos, antologia poética, fantasia e drama. Conheça A Profecia do Herdeiro e narrativas além do real.">
+  <meta name="keywords"
+    content="Leonan Freitas, A Profecia do Herdeiro, Literatura de Fantasia, Contos, Poesia, Escritor Paraense">
+  <meta name="author" content="Leonan Freitas">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#120C0D">
+
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://writer-landing-page-plum.vercel.app/">
+  <meta property="og:title" content="Leonan Freitas | Gabinete Literário">
+  <meta property="og:description"
+    content="Entre a fantasia, o cotidiano e o drama: contos, poesias e universos de Leonan Freitas.">
+  <meta property="og:image" content="https://writer-landing-page-plum.vercel.app/og-image.png">
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:title" content="Leonan Freitas | Gabinete Literário">
+  <meta property="twitter:description"
+    content="Entre a fantasia, o cotidiano e o drama: contos, poesias e universos de Leonan Freitas.">
+
+  <title>Leonan Freitas | Gabinete Literário</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bilbo+Swash+Caps&family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/backgrounds.css">
+  <link rel="stylesheet" href="css/effects.css">
+  <link rel="icon" href="assets/feather.svg">
+</head>
+
+<body data-bg-mode="stars">
+  <!-- Camadas de Fundo Animado -->
+  <div class="bg-stage" id="bg-stage" aria-hidden="true">
+    <div class="bg-nebula"></div>
+    <div class="stars-layer stars-sm"></div>
+    <div class="stars-layer stars-md"></div>
+    <div class="stars-layer stars-lg"></div>
+    <div class="shooting-stars">
+      <span></span><span></span><span></span>
+    </div>
+    <canvas id="particles-canvas"></canvas>
+  </div>
+
+  <!-- Barra de Progresso de Leitura (Ativa nos Contos) -->
+  <div class="reading-progress-track" id="reading-progress-track" aria-hidden="true">
+    <div class="reading-progress-bar" id="reading-progress-bar"></div>
+  </div>
+
+  <!-- Cabeçalho Responsivo -->
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a href="#salao" class="brand-mark" data-route="salao" aria-label="Início - Leonan Freitas">
+        <span class="brand-name">Leonan Freitas</span>
+        <span class="brand-sub">Literatura &amp; Poesia</span>
+      </a>
+
+      <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="site-nav">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Navegação principal">
+        <a href="#salao" data-route="salao" class="nav-link active">Início</a>
+        <a href="#contos" data-route="contos" class="nav-link">Contos</a>
+        <a href="#poemas" data-route="poemas" class="nav-link">Poemas</a>
+        <a href="#obras" data-route="obras" class="nav-link">Livros &amp; Universos</a>
+        <a href="#arquivo" data-route="arquivo" class="nav-link">
+          Arquivo Perdido
+          <span class="nav-badge" id="nav-archive-badge" title="Manuscritos revelados">0/3</span>
+        </a>
+        <a href="#caderno" data-route="caderno" class="nav-link">
+          Caderno
+          <span class="nav-badge" id="nav-notes-badge" title="Trechos salvos">0</span>
+        </a>
+        <a href="#sobre" data-route="sobre" class="nav-link">Sobre &amp; Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Conteúdo Principal -->
+  <main id="app-view" class="app-view" tabindex="-1"></main>
+
+  <!-- Barra Flutuante de Seleção de Texto (Para gerar cartão de frase específica) -->
+  <div class="selection-popover" id="selection-popover" hidden>
+    <button type="button" class="sel-btn" id="btn-quote-selection">Guardar frase</button>
+    <span class="sel-sep"></span>
+    <button type="button" class="sel-btn sel-btn-accent" id="btn-card-selection">Cartão PNG</button>
+  </div>
+
+  <!-- Controle Flutuante de Som Ambiente e Fundo Animado -->
+  <aside class="ambient-dock" id="ambient-dock" aria-label="Som ambiente e fundo animado">
+    <button type="button" class="dock-toggle" id="dock-toggle" aria-expanded="false">
+      <span class="sound-bars" id="sound-bars" aria-hidden="true">
+        <i></i><i></i><i></i>
+      </span>
+      <span class="dock-label" id="dock-current-label">Ambiente</span>
+    </button>
+
+    <div class="dock-panel" id="dock-panel" hidden>
+      <div class="dock-section">
+        <div class="dock-header-row">
+          <span class="dock-title">Trilha Ambiente (MP3)</span>
+          <span class="dock-status" id="audio-status-text">Mudo</span>
+        </div>
+        <div class="dock-pills" role="group" aria-label="Selecionar trilha sonora">
+          <button type="button" class="dock-pill active" data-audio="mute">Mudo</button>
+          <button type="button" class="dock-pill" data-audio="rain">Chuva</button>
+          <button type="button" class="dock-pill" data-audio="piano">Piano</button>
+          <button type="button" class="dock-pill" data-audio="night">Noite</button>
+        </div>
+        <div class="volume-row">
+          <label for="ambient-volume">Volume</label>
+          <input type="range" id="ambient-volume" min="0" max="1" step="0.05" value="0.45">
+        </div>
+      </div>
+
+      <div class="dock-section">
+        <span class="dock-title">Fundo Animado</span>
+        <div class="dock-pills" role="group" aria-label="Selecionar fundo animado">
+          <button type="button" class="dock-pill active" data-bg="stars">Estrelas</button>
+          <button type="button" class="dock-pill" data-bg="nebula">Nebulosa</button>
+          <button type="button" class="dock-pill" data-bg="rain">Chuva</button>
+          <button type="button" class="dock-pill" data-bg="embers">Brasas</button>
+          <button type="button" class="dock-pill" data-bg="clean">Limpo</button>
+        </div>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Modal de Citação, Anotação & Cartão PNG (Com escolha de tema) -->
+  <div class="modal-backdrop" id="quote-modal" hidden>
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="quote-modal-title">
+      <button type="button" class="modal-close" id="quote-modal-close" aria-label="Fechar">&times;</button>
+      <span class="eyebrow">Citação &amp; Cartão</span>
+      <h3 id="quote-modal-title">Guardar ou Baixar Imagem</h3>
+
+      <div class="card-theme-selector" role="group" aria-label="Estilo do cartão PNG">
+        <span>Estilo do cartão:</span>
+        <button type="button" class="theme-chip active" data-card-theme="wine">Vinho</button>
+        <button type="button" class="theme-chip" data-card-theme="paper">Papel</button>
+        <button type="button" class="theme-chip" data-card-theme="ebony">Ébano</button>
+      </div>
+
+      <div class="card-preview-wrap">
+        <canvas id="quote-card-canvas" width="1080" height="1350"></canvas>
+      </div>
+
+      <div class="modal-field">
+        <label for="marginalia-note-input">Anotação pessoal (opcional, fica salva no seu Caderno):</label>
+        <textarea id="marginalia-note-input" rows="2" placeholder="Escreva o que este trecho despertou em você..."></textarea>
+      </div>
+
+      <div class="modal-actions">
+        <button type="button" class="btn btn-primary" id="btn-save-marginalia">Guardar no Caderno</button>
+        <button type="button" class="btn btn-outline" id="btn-download-card">Baixar Cartão PNG</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Notificações Discretas -->
+  <div class="toast-stack" id="toast-stack" aria-live="polite"></div>
+
+  <!-- Rodapé -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="footer-sig">Leonan Freitas</span>
+        <p>Histórias entre o cotidiano, o drama e a fantasia.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#salao" data-route="salao">Início</a>
+        <a href="#contos" data-route="contos">Contos</a>
+        <a href="#poemas" data-route="poemas">Poemas</a>
+        <a href="#obras" data-route="obras">Livros &amp; Universos</a>
+        <a href="#arquivo" data-route="arquivo">Arquivo Perdido</a>
+        <a href="#sobre" data-route="sobre">Contato</a>
+      </div>
+      <div class="footer-copy">
+        &copy; 2026 Leonan Freitas &middot; Todos os direitos reservados
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+
+</html>

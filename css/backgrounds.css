@@ -1,0 +1,180 @@
+/* ==========================================================================
+   FUNDOS ANIMADOS (Estrelas em Camadas, Estrelas Cadentes, Nebulosa & Chuva)
+   ========================================================================== */
+
+.bg-stage {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 1;
+  background: radial-gradient(ellipse at bottom, #1D1418 0%, #10090A 100%);
+  transition: background 0.8s ease;
+}
+
+/* Modo Nebulosa / Gradiente Animado Fluido */
+.bg-nebula {
+  position: absolute;
+  inset: -25%;
+  opacity: 0;
+  background: radial-gradient(circle at 25% 30%, rgba(111, 29, 43, 0.35), transparent 45%),
+              radial-gradient(circle at 75% 65%, rgba(62, 43, 99, 0.32), transparent 50%),
+              radial-gradient(circle at 50% 85%, rgba(197, 164, 114, 0.16), transparent 45%);
+  background-size: 160% 160%;
+  transition: opacity 0.8s ease;
+}
+
+body[data-bg-mode="nebula"] .bg-nebula {
+  opacity: 1;
+  animation: nebulaDrift 18s ease-in-out infinite alternate;
+}
+
+@keyframes nebulaDrift {
+  0% {
+    transform: translate3d(-3%, -2%, 0) scale(1);
+    filter: hue-rotate(0deg);
+  }
+  50% {
+    transform: translate3d(3%, 2%, 0) scale(1.06);
+    filter: hue-rotate(18deg);
+  }
+  100% {
+    transform: translate3d(-2%, 3%, 0) scale(1.02);
+    filter: hue-rotate(-14deg);
+  }
+}
+
+/* Camadas de Estrelas (Baseadas no sistema de 3 velocidades do usuário) */
+.stars-layer {
+  position: absolute;
+  top: 0;
+  left: 0;
+  background: transparent;
+  opacity: 0;
+  transition: opacity 0.7s ease;
+}
+
+body[data-bg-mode="stars"] .stars-layer,
+body[data-bg-mode="nebula"] .stars-layer {
+  opacity: 1;
+}
+
+.stars-sm {
+  width: 1px;
+  height: 1px;
+  animation: animStar 55s linear infinite;
+}
+
+.stars-sm::after {
+  content: "";
+  position: absolute;
+  top: 2000px;
+  width: 1px;
+  height: 1px;
+  background: transparent;
+  box-shadow: inherit;
+}
+
+.stars-md {
+  width: 2px;
+  height: 2px;
+  animation: animStar 105s linear infinite;
+}
+
+.stars-md::after {
+  content: "";
+  position: absolute;
+  top: 2000px;
+  width: 2px;
+  height: 2px;
+  background: transparent;
+  box-shadow: inherit;
+}
+
+.stars-lg {
+  width: 3px;
+  height: 3px;
+  border-radius: 50%;
+  animation: animStar 155s linear infinite;
+}
+
+.stars-lg::after {
+  content: "";
+  position: absolute;
+  top: 2000px;
+  width: 3px;
+  height: 3px;
+  border-radius: 50%;
+  background: transparent;
+  box-shadow: inherit;
+}
+
+@keyframes animStar {
+  from { transform: translateY(0px); }
+  to { transform: translateY(-2000px); }
+}
+
+/* Estrelas Cadentes Ocasionais */
+.shooting-stars {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  transition: opacity 0.6s ease;
+}
+
+body[data-bg-mode="stars"] .shooting-stars {
+  opacity: 1;
+}
+
+.shooting-stars span {
+  position: absolute;
+  top: 12%;
+  right: 15%;
+  width: 110px;
+  height: 1px;
+  background: linear-gradient(90deg, rgba(242, 232, 213, 0.85), transparent);
+  transform: rotate(-35deg);
+  opacity: 0;
+  animation: shootStar 9s linear infinite;
+}
+
+.shooting-stars span:nth-child(2) {
+  top: 28%;
+  right: 45%;
+  animation-delay: 3.4s;
+  animation-duration: 11s;
+}
+
+.shooting-stars span:nth-child(3) {
+  top: 8%;
+  right: 70%;
+  animation-delay: 6.8s;
+  animation-duration: 13s;
+}
+
+@keyframes shootStar {
+  0% {
+    opacity: 0;
+    transform: rotate(-35deg) translateX(0);
+  }
+  4% {
+    opacity: 0.9;
+  }
+  14% {
+    opacity: 0;
+    transform: rotate(-35deg) translateX(-420px);
+  }
+  100% {
+    opacity: 0;
+    transform: rotate(-35deg) translateX(-420px);
+  }
+}
+
+#particles-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
