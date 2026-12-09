@@ -1637,10 +1637,20 @@ button {
     display: none;
   }
 
-  /* No mobile, colunas de leitura sempre cabem 100% sem rolagem horizontal */
+  /* No mobile, oculta o seletor de largura e mantém a coluna de leitura fluida */
+  .ctrl-group[aria-label="Largura do texto"] {
+    display: none;
+  }
+
   .reader-wrapper {
     max-width: 100% !important;
     padding: 1.35rem 1.15rem;
+  }
+
+  .reader-head,
+  .reader-body,
+  .reader-footer-box {
+    max-width: 100%;
   }
 
   .story-para {

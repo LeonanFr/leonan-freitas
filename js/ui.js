@@ -51,7 +51,7 @@ export function renderSalao() {
         <div>
           <span class="home-card-kicker">Narrativas</span>
           <h2>Contos</h2>
-          <p>Histórias completas com sala de leitura ajustável, seleção de frases para cartão e conexões entre textos.</p>
+          <p>Histórias que partem do cotidiano, da memória e das pequenas rupturas que mudam a maneira de olhar um dia.</p>
         </div>
         <a href="#contos" data-route="contos" class="home-card-link">Ler ${STORIES.length} contos &rarr;</a>
       </article>
@@ -60,7 +60,7 @@ export function renderSalao() {
         <div>
           <span class="home-card-kicker">Antologia</span>
           <h2>Poemas</h2>
-          <p>Sonetos, canções e versos livres em baralho interativo ou estante filtrável por forma.</p>
+          <p>Sonetos, canções e versos livres, entre formas fixas, experimentações e diferentes maneiras de dizer.</p>
         </div>
         <a href="#poemas" data-route="poemas" class="home-card-link">Abrir ${POEMS.length} poemas &rarr;</a>
       </article>
@@ -69,16 +69,16 @@ export function renderSalao() {
         <div>
           <span class="home-card-kicker">Obra Publicada</span>
           <h2>Livros &amp; Universos</h2>
-          <p>Conheça A Profecia do Herdeiro, as avaliações dos leitores e os mundos em construção.</p>
+          <p>Conheça A Profecia do Herdeiro, leia as impressões de quem já acompanhou a história e explore outros mundos em desenvolvimento.</p>
         </div>
         <a href="#obras" data-route="obras" class="home-card-link">Ver livro e universos &rarr;</a>
       </article>
 
       <article class="home-card">
         <div>
-          <span class="home-card-kicker">Bastidores</span>
+          <span class="home-card-kicker">Conteúdo Extra</span>
           <h2>Arquivo Perdido</h2>
-          <p>Rascunhos, fotos de manuscritos e trechos descartados liberados conforme você lê (${state.worksRead.length} textos lidos).</p>
+          <p>Notas de leitura, fragmentos e conteúdos complementares ligados às obras (${state.worksRead.length} textos lidos).</p>
         </div>
         <a href="#arquivo" data-route="arquivo" class="home-card-link">Abrir arquivo &rarr;</a>
       </article>
@@ -517,11 +517,11 @@ export function renderArquivoPerdido() {
   const totalWorksRead = state.worksRead.length;
 
   return `
-    <section>
-      <span class="eyebrow">Bastidores &amp; Rascunhos</span>
+   <section>
+      <span class="eyebrow">Notas &amp; Fragmentos</span>
       <h1 class="page-title">Arquivo Perdido</h1>
       <p class="page-desc">
-        Anotações de processo, frases descartadas e fotos de rascunhos escritos à mão. Cada arquivo é liberado quando você conclui a leitura correspondente.
+        Conteúdos complementares sobre contos e poemas: notas de leitura, relações entre textos e fragmentos. Alguns arquivos são liberados conforme você conclui as leituras.
       </p>
 
       <div class="archive-grid">
@@ -558,7 +558,7 @@ export function renderArquivoPerdido() {
               <div class="archive-blurred" aria-hidden="true">
                 <span class="eyebrow">Arquivo Selado</span>
                 <h2 style="font-family:var(--font-display); font-size:1.65rem; margin-bottom:0.85rem;">${escapeHtml(item.title)}</h2>
-                <p>Notas originais, trechos que ficaram de fora da versão final e observações sobre a construção da narrativa.</p>
+                <p>Notas de leitura, relações entre textos e comentários sobre a construção da narrativa.</p>
               </div>
               <div class="archive-lock-overlay">
                 <span class="eyebrow">Bloqueado</span>

@@ -80,7 +80,7 @@ export const UNIVERSES = [
     tag: "Universo Publicado",
     title: "A Ordem dos Guardiões",
     description:
-      "O mundo de A Profecia do Herdeiro integrado diretamente ao gabinete: leitura da degustação, Atlas da Ordem, Arquivo com Linha do Tempo e Bestiário, e a Iniciação interativa.",
+      "Anjos, demônios e a Chama primordial compõem o universo de A Profecia do Herdeiro. Explore seus lugares, personagens, criaturas e acontecimentos.",
     linkLabel: "Conhecer o universo",
     route: "universo",
   },
@@ -89,7 +89,7 @@ export const UNIVERSES = [
     tag: "Contos & Realismo",
     title: "Frestas do Cotidiano",
     description:
-      "Narrativas centradas na memória doméstica, na passagem das horas e nos objetos que permanecem depois que as pessoas partem.",
+      "Contos em que a rotina, a memória e os pequenos acontecimentos deixam aparecer aquilo que costuma passar despercebido.",
     linkLabel: "Explorar contos",
     route: "contos",
   },
@@ -98,8 +98,8 @@ export const UNIVERSES = [
     tag: "Em Escrita",
     title: "Próximas Obras & Manuscritos",
     description:
-      "Novos projetos em desenvolvimento — incluindo novas narrativas longas, histórias com caminhos alternativos e cadernos de rascunhos.",
-    linkLabel: "Ver Arquivo Perdido",
+      "Projetos em desenvolvimento, entre novas narrativas longas, histórias com caminhos alternativos e outras possibilidades de leitura.",
+    linkLabel: "Abrir Arquivo Perdido",
     route: "arquivo",
   },
 ];
@@ -352,10 +352,9 @@ export const STORIES = [
     id: "a-cadeira-ainda-esta-de-pe",
     title: "A cadeira ainda está de pé",
     subtitle:
-      "Um piano fechado, uma fotografia que nunca termina e a chuva na calha.",
+      "Uma casa, um piano fechado e lembranças que se confundem entre passado e presente.",
     bgMode: "rain",
-    contentWarning:
-      "Nota de leitura: aborda memória familiar, luto e finitude.",
+    contentWarning: "Nota de leitura: memória familiar, luto e finitude.",
     excerpt:
       "Você não veio. Pelo menos foi o que pensei quando ouvi o clique e a sala ficou quieta. Esperei que alguma coisa viesse depois, um barulho maior, um susto, mas só ouvi a chuva na calha.",
     paragraphs: [
@@ -396,7 +395,7 @@ export const STORIES = [
     id: "seis-e-quarenta-e-cinco",
     title: "Seis e quarenta e cinco",
     subtitle:
-      "Quinze minutos antes do despertador, o homem da vassoura e as folhas da mangueira.",
+      "O café, a rua e um vizinho que varre as folhas da mangueira: uma manhã que se demora nos detalhes.",
     bgMode: "stars",
     contentWarning: "",
     excerpt:
@@ -445,42 +444,38 @@ export const STORIES = [
 export const SECRET_ARCHIVES = [
   {
     id: "bastidores-cadeira",
-    title: "Bastidores · A cadeira ainda está de pé",
+    title: "Nota de leitura · A cadeira ainda está de pé",
     unlockHint:
-      "Conclua a leitura do conto 'A cadeira ainda está de pé' para liberar estas notas.",
+      "Conclua a leitura do conto 'A cadeira ainda está de pé' para liberar esta nota.",
     requirement: { specificWorkId: "a-cadeira-ainda-esta-de-pe" },
-    context: "Notas de escrita & Frases descartadas",
-    image: "assets/manuscripts/rascunho-cadeira.jpg",
+    context: "Memória, objetos & ausência",
+    image: "",
     paragraphs: [
-      "A imagem inicial deste conto nasceu antes do narrador: uma cadeira branca de plástico na calçada, com uma perna torta, segurando o peso de um dia inteiro.",
-      "Trecho descartado da primeira versão: 'O piano não precisava estar afinado para continuar ocupando a sala. Algumas coisas ficam apenas para impedir que o espaço fique vazio demais.'",
-      // "Salvar a imagem como assets/manuscripts/rascunho-cadeira.jpg.",
+      "A cadeira na calçada, o piano e a fotografia atravessam as lembranças do narrador. Entre a casa dos pais e o presente, as imagens retornam enquanto passado e presente se confundem.",
     ],
   },
   {
     id: "bastidores-seis-quarenta-cinco",
-    title: "Bastidores · Seis e quarenta e cinco",
+    title: "Nota de leitura · Seis e quarenta e cinco",
     unlockHint:
-      "Conclua a leitura do conto 'Seis e quarenta e cinco' para revelar este arquivo.",
+      "Conclua a leitura do conto 'Seis e quarenta e cinco' para liberar esta nota.",
     requirement: { specificWorkId: "seis-e-quarenta-e-cinco" },
-    context: "Caderno de observações & Estrutura",
-    image: "assets/manuscripts/rascunho-manha.jpg",
+    context: "Cotidiano & passagem do tempo",
+    image: "",
     paragraphs: [
-      "Todo o conto foi construído em torno da repetição silenciosa: o homem que varre as folhas da mangueira, a camisa azul no varal e os quinze minutos antes de o despertador tocar.",
-      "Quando o vizinho desaparece, a ausência não precisa ser explicada com grandes cenas — basta a vassoura encostada e as folhas voltando a se acumular junto ao poste.",
+      "O conto acompanha uma manhã em movimentos circulares: o narrador observa o vizinho, ocupa-se de pequenas tarefas e retorna às mesmas imagens. Quando o homem deixa de aparecer, a rotina ganha outro significado.",
     ],
   },
   {
     id: "caderno-poetica",
-    title: "Caderno · O limiar entre fantasia e drama",
+    title: "Caderno · Formas, ritmos e temas",
     unlockHint:
-      "Leia 3 poemas no baralho ou na estante para revelar este fragmento.",
+      "Leia 3 poemas no baralho ou na estante para liberar este fragmento.",
     requirement: { minWorksRead: 3 },
-    context: "Reflexão sobre escrita",
+    context: "Notas sobre poesia",
     image: "",
     paragraphs: [
-      "A fantasia e o realismo psicológico parecem territórios opostos apenas para quem olha o mapa de longe. De perto, ambos nascem da mesma pergunta: o que acontece quando uma consciência enfrenta aquilo que não cabe na linguagem comum?",
-      "Seja diante de uma guerra ancestral entre anjos e demônios, seja diante de uma xícara rachada no fundo do armário, o texto só respira quando deixa espaço para o leitor completar o silêncio.",
+      "Sonetos, canções e versos livres convivem na antologia. As formas variam, mas os poemas retornam a temas como tempo, afeto, espera e transformação.",
     ],
   },
 ];
