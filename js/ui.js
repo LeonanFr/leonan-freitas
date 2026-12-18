@@ -32,6 +32,12 @@ function escapeHtml(str) {
     .replace(/"/g, "&quot;");
 }
 
+function formatStoryParagraph(str) {
+  return escapeHtml(str)
+    .replace(/&lt;em&gt;/g, "<em>")
+    .replace(/&lt;\/em&gt;/g, "</em>");
+}
+
 export function renderSalao() {
   const state = storage.get();
   return `
@@ -194,12 +200,12 @@ export function renderStoryReader(storyId) {
           .map(
             (p, idx) => `
           <p class="story-para" data-story-id="${story.id}" data-para-index="${idx}">
-            ${escapeHtml(p)}
+            ${formatStoryParagraph(p)}
             <button type="button" class="para-action-btn"
               title="Guardar parágrafo ou gerar cartão PNG"
               data-action="open-quote"
               data-quote="${escapeHtml(p)}"
-              data-source="${escapeHtml(story.title)}">&#10078;</button>
+              data-source="${formatStoryParagraph(story.title)}">&#10078;</button>
           </p>
         `,
           )

@@ -549,6 +549,100 @@ export const STORIES = [
       },
     },
   },
+  {
+    id: "a-linha-de-dentro",
+    title: "A linha de dentro",
+    subtitle:
+      "Um barco parado no largo, um nó que não solta e a fronteira entre corpo, memória e água.",
+    bgMode: "rain",
+    contentWarning: "Nota de leitura: doença, luto e dissolução.",
+    excerpt:
+      "Puxar é uma maneira de ficar. Meu pai me ensinou isso antes da vara, quando deixou a linha correr entre meus dedos pela primeira vez.",
+    paragraphs: [
+      "Puxar é uma maneira de ficar. Meu pai me ensinou isso antes da vara, quando deixou a linha correr entre meus dedos pela primeira vez. Eu ainda não entendia, mas a mão já sabia fechar em torno do fio. A linha fina marca o dedo indicador, cava uma pequena vala na pele que demora a voltar. Trouxe a garrafa de água, o pão embrulhado no pano e a caixa de anzóis. Esqueci o casaco.",
+      "Meu pai nunca esquecia nada. Tinha o pano no bolso e uma faca pequena de cabo escuro. A lâmina abria o peixe de uma ponta à outra sobre a tábua, o sangue descendo até a quina da madeira. Meu filho tinha medo daquela faca. Eu também tive. O pai dizia que o peixe precisava abrir, não há outro jeito de chegar à carne, e enfiava os dedos por dentro da barriga prateada. A mão dele entrava no peixe e a minha entrava na mão dele: essa temperatura ainda mora no meu pulso. O menino olhava de longe, os pés descalços na areia, esperando o chamado. Depois fui eu que chamei. O pai já estava na proa.",
+      "Estou sozinho no barco. A água está morna. Há um pouco de vento, não levanta a superfície, só empurra o barco de lado e deixa uma faixa escura junto ao casco. Alguém contou as respirações e parou no número doze. Meu pai proibia contar as ondas: a gente começava por uma e, quando chegava à décima, já não sabia se era a mesma que tinha contado antes. O médico escreveu no papel branco. Câncer. Câncer. Que sentido tem escrever o que o corpo já carrega sem letra? O médico tinha a mão limpa. Meu pai nunca teve a mão limpa.",
+      "Quero pescar alguma coisa que não precise levar para casa.",
+      "O anzol caiu longe. A linha riscou a superfície e sumiu. O fio desce reto e puxa o barco já balança de lado dentro do peito. A vara vibra entre as mãos. O horizonte não sai do lugar, embora tudo se mexa um pouco, a água debaixo do casco, o homem sentado, a camisa pregada nas costas. O fundo ainda não respondeu, mas alguma coisa já pesa na mão.",
+      "O menino tinha os dentes separados na frente e um redemoinho no cabelo que não obedecia ao pente. O pai também. A mão pequena apertava a minha sobre a vara. Não aperta tanto, deixa correr. O fio queimava o indicador quando o peixe corria, e ele ria, sem medo da ardência, rindo inteiro para o vento. Eu penteava o cabelo do pai. Ele penteava o do menino. A água bate no casco e molha o pão ainda está inteiro dentro do pano.",
+      "Naquele tempo havia sempre pão. Um pedaço para cada um, às vezes dois para o menino, fome grande depois de remar. Meu pai partia o seu ao meio e deixava uma metade no meu colo. Eu fazia o mesmo com meu filho. O pano ficava úmido, cheiro de farinha e de peixe juntos, areia grudada nos pedaços caídos perto dos pés. Hoje o pão está sobre o banco. Não abri o pano. O sal secou na dobra, deixou uma linha branca. O sal, o sal que come e segura tudo ao mesmo tempo.",
+      "O peixe sabe.",
+      "O peso chega primeiro no braço, depois no ombro, depois atrás do osso. O pai puxava com o corpo inteiro. O menino puxava olhando a cara do homem — um susto claro subindo da ponta dos dedos até o rosto antes de o peixe aparecer. A água devolve o olho sem piscar. Guelra aberta, boca vermelha, tábua, balde. Respirar depois que acabou a água. O menino soprava as guelras, queria o peixe de volta no fôlego. Meu pai mandava parar. Eu dizia para deixar. A boca continuava aberta, recebendo o ar que não vinha.",
+      "Pela manhã a camisa estava limpa sobre a cadeira. A enfermeira trocou o lençol na janela branca sem sol. O homem deitado sentia a dobra do tecido no lado esquerdo, perto das costelas. Na casa da margem entra o sol nas costas do pai sentado à mesa. O homem no barco não deita. A cama subiu quando passou uma onda e a enfermeira segurou o braço não bebe com a linha presa na mão. Ela tem o rosto da mãe que não conheci. Ela tem o rosto da mãe que esqueci. O copo na mesa com água até a metade, a marca da boca na borda, uma pequena crosta de sal onde o vidro secou.",
+      "Meu pai não bebia água pescando. O mar já era água demais. Levava café em garrafa de alumínio, deixava esfriar até ficar amargo e preto. O menino molhava a boca na água do barco, escondido, eu fingia não ver. Depois cresceu, passou a trazer mochila, camisa extra, o telefone sem sinal ali no largo. Um dia disse que não podia ir. No outro também. Eu disse que não tinha problema. O pai ficou olhando a água por um tempo e recolheu a linha. O anzol veio vazio.",
+      "A linha está na mão do pai. Passa no osso da minha. Sai pela unha comida do menino. A aliança que ele ainda não usa aperta o indicador. Quando crescer vai me levar para pescar. Já levou. Os pés pequenos batem na borda da proa. O mar espera. O chapéu de palha tem uma falha na aba por onde entra um pedaço de manhã. O pai inclina a cabeça e a luz atravessa a trama, desenha pequenos quadrados na testa. A mesma luz abre manchas no meu braço. A pele está mais fina, os pelos molhados mesmo quando o vento sopra.",
+      "Meu pai morreu na terça. Era domingo quando não fomos pescar e a casa encheu de pratos cobertos com pano. Havia um peixe no tanque desde a véspera. Ninguém trouxe aquele peixe, ele só estava lá. O menino tinha ido à cidade com a mãe. Depois o peixe sumiu. O pai sumiu. O menino foi para a escola. Ficou a vara, a faca e o chapéu com a falha na aba dentro de algum armário. O sal come devagar e deixa a forma. Uma vez achei o chapéu atrás das caixas, com uma aranha dentro. Sacudi a areia, passei a mão na aba e guardei outra vez. O menino perguntou de quem era. Eu disse que era meu. E não menti: de tanto não saber de quem é, já não cabe em ninguém.",
+      "A água puxa.",
+      "O braço sobe sem ordem. A fisgada entra no peito atravessa o ombro acha o nó precisa ficar firme. Precisa deixar correr. O fio passa pela argola da vara e volta pelo ar, treme antes de tocar a água, estremece no dedo. Lá embaixo alguma coisa acompanha. Não há pressa. O peso cresce devagar, devagar, o barco inclina e o homem inclina junto, a borda quase roça a superfície, o sal chega ao canto da boca. O fio treme na água antes de tremer na mão.",
+      "Faca escura, tábua molhada, a guelra fria antes do osso, o dente separado no vento, o redemoinho sem pente, sal no corte do dedo, a camisa branca dentro do balde, água pela metade do copo, sal. O pai limpava o peixe com a faca e eu segurava a cauda. O menino segurava minha camisa para não escorregar. A cauda batia na madeira, a madeira batia no barco, o barco recebia a onda por baixo. Ninguém soltava. A pancada passava de uma coisa à outra, sem encontrar onde parar.",
+      "O riso arrebenta a linha com a boca cheia de vento. O riso agora está dentro da água e a água ri de boca aberta. O menino se inclina para olhar, o homem segura seu cinto, o pai segura o homem pelo ombro. O peixe escapa e a linha volta depressa, chicoteando a superfície. Um risco vermelho fica no indicador. O pai cospe no mar. O menino ri mais alto. Areia entre os dentes, gosto salgado, sol na nuca.",
+      "Não volto para a margem. Na margem há cadeira, camisa parada, telefone. Não quero ouvir o nome na boca de outra pessoa. No barco, ele já se soltou de mim. O pai chama menino mesmo com o filho na porta. O filho chama pai mesmo sem mão para segurar. O menino debaixo da mesa, o pai na porta, a mão na nuca para não cair. O telefone toca e alguém deixa tocar, a onda bate na madeira, bate outra vez, a cama estreita prende o corpo pelas laterais. A enfermeira diz que precisa trocar o curativo. O pai diz para não mexer no anzol. Meu filho pergunta se já podemos ir embora.",
+      "O peixe veio.",
+      "O barco estremece o peito acompanha a linha corta o pulso onde a agulha deixou a água descer fria, devagar. Deixa cansar, dizia meu pai. O braço cansa, o câncer também pesa, a linha corre até o cotovelo e volta, escama na camisa aberta, escama no papel branco, a letra grande entra no corte não fecha mais. O risco seco da linha correndo, doze, puxa, deita, doze. A janela branca sem margem para os mortos. A boca larga lá embaixo puxa o anzol, o pão, a mão.",
+      "O homem se inclina mais. A água alcança a camisa escurece no peito e desce pela costura até a manga. A borda recebe a onda inclina o homem sobre a água. O ombro toca a superfície afunda a dobra até o braço. Uma faixa clara atravessa a manga, encontra o vinco da onda e continua para longe do barco. O fio ainda está preso ao indicador. A mão não se abre. O ombro fica fora, o rosto fica fora, mas a água sobe pela lateral do pescoço até a pele junto à orelha, cabelo escuro, pesado, misturado à espuma.",
+      "O braço entra na água sustenta o barco pela borda. O peso muda de lugar. A camisa prende no peito, a água prende na camisa, e a costura que atravessa o ombro segue pela superfície até sumir junto ao casco. A linha passa pelo corte do indicador abre a pele outra vez. O sangue corre pelo dedo encontra a água e se espalha num fio estreito, acompanha a corrente debaixo do barco. O homem olha para a mão. A mão está baixa, encostada na superfície, o pulso erguido até a altura da madeira. O corte permanece no indicador, mas a água leva a cor.",
+      "Segura aqui.",
+      "A mão pequena fecha na minha. Dedo aberto, anzol, unha, a faca do nó. Firme, precisa correr. O menino não levanta a vara. Eu seguro por baixo. Meu pai segura por cima. A mão pequena já não cabe inteira no meu pulso; agora alcança a vara sem ajuda. A mão de cima é maior agora, manchas escuras perto das unhas, pequena cicatriz na base do polegar. O fio atravessa a palma sai entre os dedos bebe o sal. Uma voz chama do outro lado do barco. A boca abre para responder, entra vento, entra sal.",
+      "Pão molhado, o sal da tábua, escuro do fundo, mancha larga no peito sem pressa, peixe atravessando a dobra, cabeça pequena dormindo no joelho, chapéu caído no rosto dormindo no barco, olho fechado via água. A agulha na mesa. O peixe sem água. Respira, para, respira. Doze.",
+      "A linha corre sobre a água. O sol toca o fio e o fio acende, um risco do barco até onde o céu encosta no mar. Meu pai mandava olhar para longe quando o peixe cansava, nunca para a ponta da vara. O menino olhava para o pai. Eu olhava para o menino. Agora há uma distância curta entre a mão e a superfície, tão curta que a sombra do dedo toca a sombra da onda. O peixe puxa e a sombra se rompe.",
+      "A manga já não distingue o que é tecido do que é corrente. A madeira range sob a superfície recebe o peso que escorre do ombro. O sal se junta no corte, endurece nas bordas, prende a pele ao fio. A dor mantém os dedos curvados. O corte deixa de sangrar onde a água fecha o pulso. O rosto continua acima da espuma, a boca aberta para o ar que vem do mar e entra sem encontrar o caminho de volta.",
+      "A linha afrouxa.",
+      "A curva na água não divide, não junta, só cerca o lugar sem nada. O pai de um lado, o filho do outro, um homem no meio, camisa aberta, pele branca, braço fino, boca seca segurando o fio sem peso. A onda passa pela borda desce pelo antebraço cobre o risco deixado pela agulha continua pelo mar até longe. A mão encontra a corrente perde o contorno dos dedos, conserva o corte. O sal entra na pele, fica na madeira, seca na camisa. O barco inclina a superfície abre uma passagem escura sob o casco.",
+      "O peixe não pesa mais.",
+      "O barco sobe, desce, sobe. A madeira range sob os pés. O banco está vazio. O pão continua embrulhado, a garrafa pela metade, o chapéu na proa. Uma gota cai do cotovelo e abre um círculo pequeno na superfície. Outro círculo aparece perto do casco. Mais adiante a água se levanta sem vento, dobra longa que acompanha o movimento do barco. O homem olha para o próprio braço. O sal secou na pele, deixou um contorno branco junto ao pelo, a mesma linha que fica na madeira depois que a água baixa.",
+      "A mão permanece fechada. O fio escapa um pouco entre os dedos, torna a prender no corte do indicador. Não está esticado nem solto: há só o peso distante, o puxão que não chega nem acaba. O pai está sentado na proa, o menino espera junto ao banco, alguém precisa cortar o pão. A água passa por baixo dos três. O corpo acompanha o barco balança sem se levantar, sem sair do lugar. O fio atravessa a mão, atravessa o casco, desce pela água até o fundo onde o peixe ainda respira. O vento passa pela camisa aberta. A onda passa pelo ombro. A dobra que começa na manga segue até o horizonte, o sol bate no sal e deixa uma faixa clara sobre a superfície.",
+      "Doze.",
+      "O pano do pão se move com o vento. O nó continua preso. A falha na aba do chapéu deixa entrar um pedaço de manhã. A mão procura a outra mão e encontra o fio.",
+      "Ainda não.",
+    ],
+    connections: {
+      sameMood: {
+        type: "story",
+        id: "a-cadeira-ainda-esta-de-pe",
+        label: "Conto: A cadeira ainda está de pé",
+      },
+      contrast: {
+        type: "story",
+        id: "seis-e-quarenta-e-cinco",
+        label: "Conto: Seis e quarenta e cinco",
+      },
+    },
+  },
+  {
+    id: "duas-calcadas",
+    title: "Duas calçadas",
+    subtitle:
+      "Três leituras num largo de chuva e raízes: um reencontro suspenso, uma casa que se esvazia e a vida que não chegou a acontecer.",
+    bgMode: "rain",
+    contentWarning: "",
+    excerpt:
+      "O calor chato do meio-dia pesa sobre a rua de ladrilho partido e sobrados com azulejos trincados, onde a sombra das mangueiras prende o bafo doce de folha podre e manga caída.",
+    paragraphs: [
+      "O calor chato do meio-dia pesa sobre a rua de ladrilho partido e sobrados com azulejos trincados, onde a sombra das mangueiras prende o bafo doce de folha podre e manga caída. Ela atravessa o largo com a sacola de algodão cru dobrada no braço, <em>a lancha largou o trapiche antes do sol,</em> desviando das raízes grossas que arrebentam o cimento e das poças da chuva da véspera sob as lonas baixas, <em>o motor bateu grosso no barro cinza até abrir uma fenda lisa na água doce,</em> enquanto lá no fim da travessa a baía cor de chumbo empurra o mormaço para dentro das portas sem fazer ruído de mar. Priprioca, alfavaca, pataqueira e breu.",
+      "Na banca do fundo, entre o peixe salgado e a casca raspada, um homem amarra maços molhados com barbante pardo ao lado de garrafas de vidro escuro. Ela escolhe os ramos, <em>uma mão raspou a ferrugem dos pregos no sobrado vazio,</em> esmaga uma ponta úmida de folha entre o polegar e o indicador até a seiva verde escurecer a pele, <em>jogou cal grossa sobre o quadrado claro que o quadro deixou,</em> pergunta o preço sem erguer o rosto, <em>fechou as venezianas de madeira pesada por dentro,</em> e guarda o maço amarrado no fundo da sacola. Priprioca, alfavaca, pataqueira e breu.",
+      "Ele sobe pela ladeira estreita que vem dos cais de pedra, trazendo um embrulho pardo debaixo do braço e uma camisa branca de manga dobrada até o cotovelo, <em>a agulha atravessou o tecido uma vez, deixou o botão preso por um resto de fio encardido,</em> um punho frouxo onde o botão pende. Reconhecem-se antes da palavra: o passo curto dele de quem ainda mede o liso das lajes molhadas, a barba mais fechada no queixo, <em>o pé da mesa arranhou as tábuas gastas de acapu na descida da escada,</em> a maneira de ela fechar os dedos sobre a alça de pano sem recuar a sombra. O ar embaixo das copas para de correr, grosso e quente contra a nuca.",
+      "Os nomes saem baixos entre o estalo de uma porta de aço que se fecha e o baque de um caixote úmido no chão. Ele conta que voltou antes do inverno grosso e alugou os altos de uma casa atrás do largo, onde a maré cheia empurra cheiro de lodo e ferrugem para o quarto; <em>os nomes nos envelopes borraram na umidade da caixa de lata,</em> ela responde que mantém a chave do portão baixo de ferro trabalhado, duas travessas acima do bueiro grande, <em>as caixas amarradas desceram uma a uma até o pátio,</em> e quando a sacola resvala do pulso ele segura a alça sem pedir licença, o polegar passando devagar pela resina verde na pele molhada do dorso dela. Priprioca, alfavaca, pataqueira e breu.",
+      "Andam juntos por entre as barracas de farinha-d'água e paneiros vazios sem nunca acertar o rumo. O sol some de uma vez atrás de um muro cinza que cresce sobre o rio, <em>a estrada de terra cortou a várzea longe da maré, folhas miúdas se juntaram no barranco e cobriram as marcas dos pneus,</em> as folhas pesadas ficam imóveis, de zinco, sem um arrepio de vento, <em>o cheiro de raiz úmida que ainda restava na pia secou junto ao ralo,</em> e uma ponta fina de pataqueira foge da sacola aberta e bate contra os nós dos dedos dele. Ele não recolhe a mão. O calor trava atrás dos olhos antes da queda da água.",
+      "A chuva das duas desaba inteira, primeiro em baque grosso sobre o telhado de barro, depois em parede branca varrendo o paralelepípedo e engolindo os rostos do outro lado do largo. Os dois correm até caberem debaixo do ferro rendilhado de um café de esquina, <em>o portão da frente bateu duas vezes no ferrolho enferrujado,</em> ombro roçando ombro sob a goteira escura que derruba caroços roxos e folhas esmagadas dentro da vala, <em>a lona do caminhão estalou sobre as cadeiras empilhadas e a chuva comeu os rastros da pedra,</em> enquanto o vapor grosso sobe do chão quente e os respingos escurecem o antebraço descoberto dele, já riscado de verde. Priprioca, alfavaca, pataqueira e breu.",
+      "Dentro, o vidro canelado embaça branco e o ventilador de parede gira devagar arrastando ar grosso de café coado no pano, madeira molhada e tinta velha. Sentam no balcão estreito de mármore lascado diante dos azulejos verdes fendidos, <em>uma xícara só ficou emborcada sobre a tábua seca da pia,</em> pedem dois copos americanos de café preto e um pão careca partido ao meio com manteiga derretida. Ela pergunta se ainda toma sem açúcar; ele confirma com a cabeça, <em>o bule de ágata esfriou no fogareiro apagado sem ninguém na cozinha,</em> e mesmo assim despeja uma colher cheia no próprio copo. O joelho dela encosta na barra úmida da calça dele e fica.",
+      "Nenhuma janela abre na parede funda. O suor do vidro desce em riscos até manchar o guardanapo ralo sob o copo, <em>a mão assinou o fim do aluguel em papel carbono,</em> ela solta o barbante da sacola e pousa um único talo úmido de pataqueira entre os dois vidros quentes, <em>arrancou do prego a última folha do calendário,</em> e o cheiro fundo de raiz e mato molhado engole o amargor da torra e a maresia doce da rua. A mão dele descansa aberta a dois dedos do talo, o polegar apertando a fibra úmida do papel sem atravessar. Priprioca, alfavaca, pataqueira e breu.",
+      "No meio da tarde as luzes amarelas dos sobrados acendem dentro da chuva que já afina sem cessar de todo. Ela pousa uma cédula dobrada junto ao pires de vidro, <em>o número antigo tocou no vazio até passar para a voz de um estranho,</em> ele deixa duas moedas escuras antes que ela retire a palma, <em>o casco da balsa abriu o banzeiro contra os troncos pretos da maré cheia,</em> o metal frio encosta na veia quente do pulso onde o verde da folha não saiu, demora ali mais tempo que a conta, e recua devagar. A chuva bate mais baixa nas calhas de folha-de-flandres.",
+      "Na calçada o bafo da terra molhada sobe até o joelho onde a rua se parte sob o túnel das raízes: a travessa da esquerda desce reta para o gradeado da baía, a da direita galga as paredes caiadas rumo ao alto. Ele puxa para cima a manga dobrada do punho onde o botão pende e diz que qualquer tarde dessas aparece, <em>o fio branco solto foi varrido junto à cal seca para fora da soleira,</em> ela acena devagar sem largar a alça úmida nem marcar hora, <em>nenhuma carta voltou com nome escrito e nenhuma porta bateu em briga,</em> olhando os dois copos vazios atrás do vidro fosco. Não se beijam, não recuam, não atravessam.",
+      "O sol fura as nuvens rasgado e branco, acendendo a pedra molhada e a névoa baixa que anda rente ao meio-fio. Ela atravessa para o outro lado do largo, as pontas da sacola esverdeadas, e some por trás de um muro de azulejos descascados, <em>a maré vazia largou o lodo grosso sobre os degraus de madeira,</em> enquanto ele fica parado na beira da guia vendo uma folha quebrada de pataqueira girar dentro da água suja até descer pelo bueiro rumo ao rio, <em>e o quarto de cima, já sem ninguém, guarda o mesmo cheiro da rua.</em> Priprioca, alfavaca, pataqueira e breu.",
+    ],
+    connections: {
+      sameMood: {
+        type: "story",
+        id: "a-linha-de-dentro",
+        label: "Conto: A linha de dentro",
+      },
+      contrast: {
+        type: "story",
+        id: "o-nome-dele",
+        label: "Conto: O nome dele",
+      },
+    },
+  },
 ];
 
 export const SECRET_ARCHIVES = [
@@ -586,6 +680,32 @@ export const SECRET_ARCHIVES = [
     image: "",
     paragraphs: [
       "O desafio era escrever pela perspectiva de uma flor sem transformá-la em uma pessoa disfarçada. Não queria que ela entendesse a morte, a saudade ou a ausência. Queria que percebesse apenas o que estava ao seu alcance: a água, as mãos, a tesoura, as pétalas. Foi dentro desse limite que o texto tomou forma.",
+    ],
+  },
+  {
+    id: "bastidores-linha-de-dentro",
+    title: "Nota de leitura · A linha de dentro",
+    unlockHint:
+      "Conclua a leitura do conto 'A linha de dentro' para liberar esta nota.",
+    requirement: { specificWorkId: "a-linha-de-dentro" },
+    context: "O homem, o peixe e o mar",
+    image: "",
+    paragraphs: [
+      "A imagem inicial veio do quadro na sala do psicólogo em Gênio Indomável. O homem no barco parece se misturar ao mar, mas ainda podemos reconhecê-lo. Quis trazer essa imagem para o conto.",
+      "Enquanto escrevia, pai e filho foram aparecendo na mesma pescaria. A linha acabou ligando os três, até já não ser possível distinguir de quem eram as mãos e o corpo dentro da água.",
+    ],
+  },
+  {
+    id: "bastidores-duas-calcadas",
+    title: "Nota de leitura · Duas calçadas",
+    unlockHint:
+      "Conclua a leitura do conto 'Duas calçadas' para liberar esta nota.",
+    requirement: { specificWorkId: "duas-calcadas" },
+    context: "Três histórias na mesma página",
+    image: "",
+    paragraphs: [
+      "A ideia veio de ouvir Scarborough Fair/Canticle como duas histórias acontecendo ao mesmo tempo. Quis experimentar isso no conto: uma história fora dos itálicos, outra dentro deles e uma terceira formada pelas duas.",
+      "As duas primeiras contam um reencontro e uma partida. A terceira é a vida que os dois poderiam ter dividido. As ervas da música deram lugar à priprioca, à alfavaca, à pataqueira e ao breu, plantas da paisagem do conto.",
     ],
   },
   {

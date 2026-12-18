@@ -8,8 +8,8 @@ Meu espaço dedicado à escrita literária. Reúne contos, poemas e livros publi
 
 O acervo reúne diferentes formas de escrita, da ficção curta à literatura de fantasia.
 
-- **Contos:** narrativas como *A cadeira ainda está de pé*, *Seis e quarenta e cinco*, *A rosa de Rosa* e *A moça pergunta que dia é hoje e eu digo o nome dele*.
-- **Livros:** apresentação de obras publicadas, incluindo *A Profecia do Herdeiro*, com sinopses e materiais relacionados aos seus universos.
+- **Contos:** narrativas como _A cadeira ainda está de pé_, _Seis e quarenta e cinco_, _A rosa de Rosa_ e _O nome dele_.
+- **Livros:** apresentação de obras publicadas, incluindo _A Profecia do Herdeiro_, com sinopses e materiais relacionados aos seus universos.
 - **Poesia:** poemas organizados de acordo com sua estrutura original, preservando versos, métrica e espaçamento.
 
 ### Desenvolvimento
