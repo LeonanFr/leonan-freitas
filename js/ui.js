@@ -33,9 +33,12 @@ function escapeHtml(str) {
 }
 
 function formatStoryParagraph(str) {
-  return escapeHtml(str)
+  const content = str.replace(/^<noindent>/, "").replace(/<\/noindent>$/, "");
+
+  return escapeHtml(content)
     .replace(/&lt;em&gt;/g, "<em>")
-    .replace(/&lt;\/em&gt;/g, "</em>");
+    .replace(/&lt;\/em&gt;/g, "</em>")
+    .replace(/&lt;br\s*\/?&gt;/g, "<br />");
 }
 
 export function renderSalao() {
@@ -135,6 +138,10 @@ export function renderContosList() {
   `;
 }
 
+function hasNoIndentTag(str) {
+  return str.startsWith("<noindent>");
+}
+
 export function renderStoryReader(storyId) {
   const story = STORIES.find((s) => s.id === storyId);
   if (!story) return renderContosList();
@@ -199,12 +206,11 @@ export function renderStoryReader(storyId) {
         ${story.paragraphs
           .map(
             (p, idx) => `
-          <p class="story-para" data-story-id="${story.id}" data-para-index="${idx}">
-            ${formatStoryParagraph(p)}
+            <p class="story-para ${hasNoIndentTag(p) ? "story-para-no-indent" : ""}" data-story-id="${story.id}" data-para-index="${idx}">            ${formatStoryParagraph(p)}
             <button type="button" class="para-action-btn"
               title="Guardar parágrafo ou gerar cartão PNG"
               data-action="open-quote"
-              data-quote="${escapeHtml(p)}"
+              data-quote="${escapeHtml(p.replace(/^<noindent>/, "").replace(/<\/noindent>$/, ""))}"
               data-source="${formatStoryParagraph(story.title)}">&#10078;</button>
           </p>
         `,

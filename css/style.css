@@ -643,6 +643,10 @@ button {
     background 0.2s ease;
 }
 
+.story-para-no-indent {
+  text-indent: 0 !important;
+}
+
 .story-para.revealed {
   opacity: 1;
   transform: translateY(0);
