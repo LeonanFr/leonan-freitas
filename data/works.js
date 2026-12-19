@@ -642,6 +642,106 @@ export const STORIES = [
       },
     },
   },
+  {
+    id: "a-ultima-demao",
+    title: "A última demão",
+    subtitle:
+      "Um homem pinta um quarto vazio e apaga, camada por camada, as marcas de uma infância que ainda permanece na parede e na pele.",
+    contentWarning: "",
+    excerpt:
+      "O homem chegou pouco depois das oito. A casa estava vazia. Na cozinha havia uma torneira aberta, mas não saía água.",
+    paragraphs: [
+      "O homem chegou pouco depois das oito. A casa estava vazia. Na cozinha havia uma torneira aberta, mas não saía água. Ele deixou a lata no chão do quarto e procurou uma tomada para ligar a extensão. Antes de começar, mediu a parede.",
+
+      "A fita da trena correu até o teto e voltou de uma vez, batendo na própria caixa. Três metros por dois e oitenta. A janela ficava à direita, estreita, com o trinco travado por uma camada velha de verniz. No teto havia apenas um fio desencapado. O homem encaixou o plugue da extensão na tomada baixa do canto, esticou o cabo até o meio da lona plástica e acendeu a luminária de garra que trouxera pendurada no balde. A luz fria pegou a parede inteira e mostrou uma rachadura perto da tomada, fina, subindo em zigue-zague até quase o interruptor.",
+
+      "Puxou a chave de fenda do bolso e forçou a tampa da lata. O aro cedeu com um estalo seco. O cheiro da tinta no quarto fechado subiu imediato, denso, frio no fundo das narinas. Mexeu o fundo com um sarrafo de madeira até a massa ficar lisa, branca sem amarelado, e despejou um pouco na bandeja. A borda da lata respingou no polegar. Ele limpou no pano, mas ficou um filete duro sob a unha do polegar manchada de tinta.",
+
+      "Deixou a janela fechada para não levantar poeira da rua. A folha da porta encostou até quase o fecho, presa por uma cunha de jornal. Antes de molhar o rolo, isolou o rodapé com fita crepe.",
+
+      "Foi ao lado da dobradiça que ele reparou no batente. A madeira já recebera branco em outra época, agora puxado para o creme. Havia seis riscos horizontais de lápis alinhados numa mesma coluna, acima do rodapé. Datas miúdas em dois deles, pequenos traços soltos nos demais. O risco mais alto tinha o traço fundo e uma letra diferente, inclinada para a frente.",
+
+      "O homem encostou o polegar no risco mais alto. A cabeça dela encaixava ali. Ela nunca ficava quieta; o lápis escorregava e ele tinha que segurar o queixo dela. No chão, junto ao rodapé, havia um toco de lápis. Ele guardou no bolso. Uma vez ela desenhou um risco no pulso dele com o mesmo lápis. Disse que era a altura dele. A ponta entrou um pouco; ficou um risco cinza debaixo da pele. Ele não apagou.",
+
+      "O homem voltou à bandeja, passou o rolo na grade duas vezes e subiu até a tomada. A espuma correu macia sobre o reboco. Quando passou pela rachadura perto da tomada, o branco entrou apenas nos lábios da fenda; o risco escuro continuou por dentro. Com a trincha, recortou os cantos do teto e a quina junto à fita crepe.",
+
+      "Levou o rolo até a porta. O barulho do rolo contra o batente era úmido e curto, um arrastar abafado que engrossava quando a haste metálica esbarrava no reboco. Desceu a espuma rente à madeira.",
+
+      "Havia seis riscos no batente. O primeiro ficava perto do joelho, o segundo um pouco acima, o terceiro quase na altura da cintura. Uma criança crescia ali. O homem passou a mão sobre a parede e encontrou o pó que a tinta antiga deixava nos dedos. Também ele tinha crescido, embora não soubesse mais onde.",
+
+      "A ponta do indicador ficou branca de cal. Ele passou os dedos na perna da calça e voltou a molhar o rolo. A tinta cobria os riscos, mas o grafite ainda atravessava por baixo, um cinza molhado subindo através do branco fresco. O cheiro da tinta no quarto fechado pesava mais perto da porta, pregava nos pelos do antebraço, entrava no colarinho úmido da camisa. O homem trabalhou sem pressa, cobrindo o vão inteiro da parede esquerda, depois o espaço estreito entre a janela e o canto, depois de novo o batente.",
+
+      "O barulho do rolo contra o batente perdeu o som áspero e virou um estalo contínuo, líquido. O braço ia e voltava num arco largo. A espuma empapava a fenda fina das letras até o sete e o dois amolecerem embaixo da camada fria. Nas bordas, a primeira passada já começava a embaçar, perdendo o brilho de água. Uma casca clara endureceu em volta da unha do polegar manchada de tinta.",
+
+      "Ele baixou a bandeja junto ao galão de água que deixara no canto, abriu a garrafa e bebeu um gole curto. O quarto devolvia o silêncio da casa. Da rua não chegava carro nem voz. A luz da luminária aquecia de leve a nuca.",
+
+      "Quando encostou o polegar na parede perto do interruptor, a superfície já não melou o dedo. Apenas puxou um pouco a pele. O branco seco sobre a rachadura perto da tomada continuava aberto no meio. No batente, os seis traços estavam mais fracos, cinzentos, afogados em duas camadas de cal que ainda deixavam ver o tamanho exato de cada parada.",
+
+      "Molhou o rolo outra vez.",
+
+      "O rolo subiu pelo batente. A tinta entrou nos riscos, cobriu as datas, um sete, um dois, a letra pequena de quem ainda não alcançava a maçaneta. Mais uma vez. O braço subia. A parede subia. A altura ficava para trás, sempre um pouco acima da mão.",
+
+      "Cada subida carregava o branco dos poros da madeira para o dorso do punho onde os pelos finos já endureciam da mesma cor da espuma o barulho do rolo contra o batente puxava o cinza para fora e enterrava o cinza outra vez. A tinta escorreu fina do aro do polegar sobre o cabo plástico. A camada mais nova ficava grossa nas quinas, tampando os sulcos fundos da ponta do lápis que marcara o risco alto.",
+
+      "A tinta secava depressa naquela manhã. O homem molhou o rolo. A porta estava aberta, havia uma menina no quarto, os pés juntos, o lápis na mão. A marca seguinte ficava na altura do peito. Ele precisou se abaixar para alcançá-la.",
+
+      "Os calcanhares encostados na madeira fria. A espinha reta contra a faixa ainda úmida. O rolo desceu pela dobra do ombro até a altura da orelha sem deixar gota, só o chiado grosso correndo rente ao cabelo preso. Ele ajustou a lâmina da palma sobre o topo da cabeça contra o batente o osso do pulso encostou na tinta fresca e saiu branco, sem dobrar o braço, a rachadura perto da tomada respirava atrás das costas enquanto a ponta cinza desenhava reto antes de parar.",
+
+      "A letra inclinada subiu pela porta acima da maçaneta. Firme, mais alta que as outras, alguém apoiava a mão aberta acima do ombro para impedir o rosto de virar o cheiro da tinta no quarto fechado descia pela garganta e secava o lado de dentro da boca junto com o reboco da parede. Os poros da madeira enchiam devagar. Os poros do antebraço enchiam devagar. O mesmo pó branco quando a ponta seca do pincel arrastava na junta. A unha do polegar manchada de tinta raspou a borda da fita e alisou o excesso.",
+
+      "A tinta puxava o braço. O braço encostava na porta onde os pés pequenos já não alcançavam o risco da cintura ele subiu outra vez a espuma no batente os seis riscos ficaram rasos dentro da mesma pele lisa e fosca, o sete sumiu antes do ombro, o dois sumiu debaixo do cotovelo, a mão dele desceu com o peso todo do rolo até o rodapé molhado.",
+
+      "Mais uma passada. A janela não abriu. O ar branco dentro do quarto ficou pesado no centro do peito. Ele fechou o vão sobre o último rastro alto. O barulho do rolo contra o batente afinou até não fazer ruído de madeira, apenas espuma contra espuma, superfície alisando superfície.",
+
+      "O rolo deitou na bandeja. Engordado de branco, imóvel.",
+
+      "As bordas secam primeiro. O brilho encolhe para o meio da parede. Engole o cinza que restava.",
+
+      "Onde havia joelho, fosco. Onde havia cintura, liso. Onde havia a letra pequena, nada além de relevo quase sem sombra.",
+
+      "Os pés no papelão frio. A bota com respingo junto ao galão de água. O cheiro da tinta no quarto fechado parado entre os dentes e o teto.",
+
+      "A luz da luminária cai reta sobre a tomada. A rachadura perto da tomada ainda parte o branco em linha preta. A tinta cobre a boca, fecha as bordas, deixa a fenda quieta lá dentro.",
+
+      "Um risco no peito. Ele dobra os joelhos no chão vazio. Uma mão espalmada no topo da cabeça. A ponta do lápis corre firme, sem tremer, no vão frio do batente onde o ombro apoia para não crescer torto. A mão pequena segurava o lápis. A mão grande segurava a mão pequena. O queixo subia um pouco quando ela ria.",
+
+      "Secou a dobradiça. Secou o cotovelo. As costas apoiadas não soltam mais pó. A pele do pulso puxa devagar, esticada pela camada fina que vai perdendo a água até ficar do tom da unha do polegar manchada de tinta.",
+
+      "Um sete. Uma mão pequena. Uma mão grande. Madeira quente de tarde, madeira fria de oito da manhã. Tudo da mesma grossura. Fosco sobre fosco.",
+
+      "Silêncio no batente. Nenhuma folha de papel. O quarto inteiro cabe numa cor só.",
+
+      "Os pés juntos não deixam marca na tinta nova.",
+
+      "Quando a tarde virou a luz da janela, o homem levantou. A parede estava inteira seca, branca sem emendas, sem cinza sob o batente. Só a rachadura perto da tomada seguia ali, fina e escura junto ao espelho plástico.",
+
+      "Arrancou a fita crepe do rodapé em uma tira só e enrolou no punho. Desligou a extensão, guardou a luminária no balde e bateu a tampa da lata com o cabo da chave de fenda até vedar o aro. Dobrou a lona plástica devagar para não levantar o branco seco das dobras.",
+
+      "Levou o balde e o galão de água até a pia da cozinha. A torneira continuava aberta e seca. Girou o registro uma vez; saiu apenas um sopro oco de ferro. Despejou água do galão sobre as próprias mãos dentro da cuba de inox.",
+
+      "A água correu leitosa para o ralo. A tinta saiu das palmas, dos vãos entre os dedos, dos pelos do antebraço. A unha do polegar manchada de tinta segurou o branco fundo no canto, sem ceder.",
+
+      "Na pele clara da parte de dentro do pulso esquerdo ficou um risco cinza. Fino, horizontal, mais grosso numa das pontas.",
+
+      "O homem esfregou o traço com a ponta do polegar molhado. Uma vez. Outra vez. A água já descia limpa pelo braço. O risco não saiu.",
+
+      "Fechou o galão, pegou a lata e a lona dobrada. No corredor, parou um instante diante do quarto vazio. Antes de girar a maçaneta, encostou a mão aberta contra o batente branco, na altura dela. A tinta estava fria e já não passava para os dedos. A mão desceu e encontrou o pulso.",
+
+      "Puxou a porta até o trinco fechar.",
+    ],
+    connections: {
+      sameMood: {
+        type: "story",
+        id: "a-cadeira-ainda-esta-de-pe",
+        label: "Conto: A cadeira ainda está de pé",
+      },
+      contrast: {
+        type: "story",
+        id: "seis-e-quarenta-e-cinco",
+        label: "Conto: Seis e quarenta e cinco",
+      },
+    },
+  },
 ];
 
 export const SECRET_ARCHIVES = [
