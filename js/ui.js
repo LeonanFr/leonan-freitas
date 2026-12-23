@@ -169,9 +169,7 @@ export function renderStoryReader(storyId) {
       data-reader-width="${state.readerWidth}"
       style="max-width: ${wrapperMaxWidth}; --reader-font-size: ${state.readerFontSize}rem; --reader-max-width: ${proseMaxWidth};">
       <div class="reader-toolbar">
-        <button type="button" class="btn btn-outline btn-sm" style="color:inherit; border-color:var(--reader-border);" data-route="contos">
-          &larr; Contos
-        </button>
+      <div class="reader-toolbar">
         <div style="display:flex; gap:0.45rem; align-items:center; flex-wrap:wrap;">
           <button type="button" class="btn btn-outline btn-sm" style="color:inherit; border-color:var(--reader-border);" data-route="contos">
             &larr; Contos
