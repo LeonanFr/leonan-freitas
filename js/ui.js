@@ -172,6 +172,14 @@ export function renderStoryReader(storyId) {
         <button type="button" class="btn btn-outline btn-sm" style="color:inherit; border-color:var(--reader-border);" data-route="contos">
           &larr; Contos
         </button>
+        <div style="display:flex; gap:0.45rem; align-items:center; flex-wrap:wrap;">
+          <button type="button" class="btn btn-outline btn-sm" style="color:inherit; border-color:var(--reader-border);" data-route="contos">
+            &larr; Contos
+          </button>
+          <button type="button" class="btn btn-outline btn-sm" style="color:inherit; border-color:var(--reader-border);" data-action="copy-story-link" data-id="${story.id}">
+            Copiar link
+          </button>
+        </div>
 
         <div class="reader-control-groups">
           <!-- Superfície -->

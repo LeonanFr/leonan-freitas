@@ -10,6 +10,14 @@ const progressTrack = document.getElementById("reading-progress-track");
 const progressBar = document.getElementById("reading-progress-bar");
 const selectionPopover = document.getElementById("selection-popover");
 
+const DEFAULT_META = {
+  title: document.title || "Leonan Freitas",
+  description:
+    document
+      .querySelector('meta[name="description"]')
+      ?.getAttribute("content") || "",
+};
+
 const state = {
   route: "salao",
   activeStoryId: null,
@@ -29,6 +37,96 @@ const state = {
   },
 };
 
+function setMetaTag(attr, key, content) {
+  let el = document.querySelector(`meta[${attr}="${key}"]`);
+  if (!el) {
+    el = document.createElement("meta");
+    el.setAttribute(attr, key);
+    document.head.appendChild(el);
+  }
+  el.setAttribute("content", content);
+}
+
+function syncDocumentMeta(story = null) {
+  if (story) {
+    const title = `${story.title} — Leonan Freitas`;
+    const desc = story.excerpt || story.subtitle || DEFAULT_META.description;
+    document.title = title;
+    setMetaTag("name", "description", desc);
+    setMetaTag("property", "og:title", title);
+    setMetaTag("property", "og:description", desc);
+    setMetaTag("property", "og:type", "article");
+    return;
+  }
+
+  document.title = DEFAULT_META.title;
+  setMetaTag("name", "description", DEFAULT_META.description);
+  setMetaTag("property", "og:title", DEFAULT_META.title);
+  setMetaTag("property", "og:description", DEFAULT_META.description);
+  setMetaTag("property", "og:type", "website");
+}
+
+function buildShareUrl(route, storyId = null) {
+  const url = new URL(window.location.href);
+  url.searchParams.delete("conto");
+  if (route === "story-reader" && storyId) {
+    url.hash = `#conto/${encodeURIComponent(storyId)}`;
+  } else {
+    url.hash = `#${route}`;
+  }
+  return url.toString();
+}
+
+function syncUrl(route, storyId = null, replace = false) {
+  const targetUrl = buildShareUrl(route, storyId);
+  if (window.location.href === targetUrl) return;
+  if (replace) {
+    window.history.replaceState({ route, storyId }, "", targetUrl);
+  } else {
+    window.history.pushState({ route, storyId }, "", targetUrl);
+  }
+}
+
+function parseLocation() {
+  const validRoutes = [
+    "salao",
+    "contos",
+    "poemas",
+    "obras",
+    "universo",
+    "arquivo",
+    "caderno",
+    "sobre",
+  ];
+
+  const params = new URLSearchParams(window.location.search);
+  const queryStory = params.get("conto");
+  if (queryStory) {
+    const found = STORIES.find((s) => String(s.id) === String(queryStory));
+    if (found) {
+      return { route: "story-reader", storyId: found.id };
+    }
+  }
+
+  const rawHash = window.location.hash.replace(/^#/, "");
+  const [prefix, slug] = rawHash.split("/");
+
+  if (prefix === "conto" && slug) {
+    const decoded = decodeURIComponent(slug);
+    const found = STORIES.find((s) => String(s.id) === decoded);
+    if (found) {
+      return { route: "story-reader", storyId: found.id };
+    }
+    return { route: "contos", storyId: null };
+  }
+
+  if (validRoutes.includes(prefix)) {
+    return { route: prefix, storyId: null };
+  }
+
+  return { route: "salao", storyId: null };
+}
+
 function showToast(text) {
   const stack = document.getElementById("toast-stack");
   if (!stack) return;
@@ -42,9 +140,8 @@ function showToast(text) {
   }, 3400);
 }
 
-audioPlayer.setOnError((trackKey) => {
-  const fileMap = { rain: "chuva.mp3", piano: "piano.mp3", night: "noite.mp3" };
-  showToast(`Áudio indisponível no momento.`);
+audioPlayer.setOnError(() => {
+  showToast("Áudio indisponível no momento.");
   syncAudioUI("mute", "Mudo");
 });
 
@@ -129,22 +226,28 @@ function render() {
   });
 
   if (state.route === "salao") {
+    syncDocumentMeta(null);
     backgrounds.setMode("stars");
     syncBackgroundUI("stars");
     appView.innerHTML = UI.renderSalao();
   } else if (state.route === "contos") {
+    syncDocumentMeta(null);
     backgrounds.setMode("stars");
     syncBackgroundUI("stars");
     appView.innerHTML = UI.renderContosList();
   } else if (state.route === "story-reader") {
     const story =
-      STORIES.find((s) => s.id === state.activeStoryId) || STORIES[0];
+      STORIES.find((s) => String(s.id) === String(state.activeStoryId)) ||
+      STORIES[0];
+    state.activeStoryId = story.id;
+    syncDocumentMeta(story);
     backgrounds.setMode(story.bgMode || "rain");
     syncBackgroundUI(story.bgMode || "rain");
     appView.innerHTML = UI.renderStoryReader(story.id);
     setupScrollReveal();
     updateReadingProgress();
   } else if (state.route === "poemas") {
+    syncDocumentMeta(null);
     const topPoem = POEMS.find((p) => p.id === state.deckOrder[0]) || POEMS[0];
     backgrounds.setMode(topPoem.bgMode || "stars");
     syncBackgroundUI(topPoem.bgMode || "stars");
@@ -154,10 +257,12 @@ function render() {
       deckOrder: state.deckOrder,
     });
   } else if (state.route === "obras") {
+    syncDocumentMeta(null);
     backgrounds.setMode("embers");
     syncBackgroundUI("embers");
     appView.innerHTML = UI.renderObras();
   } else if (state.route === "universo") {
+    syncDocumentMeta(null);
     backgrounds.setMode("embers");
     syncBackgroundUI("embers");
     appView.innerHTML = UI.renderUniverso(state.universe);
@@ -165,14 +270,17 @@ function render() {
       updateReadingProgress();
     }
   } else if (state.route === "arquivo") {
+    syncDocumentMeta(null);
     backgrounds.setMode("nebula");
     syncBackgroundUI("nebula");
     appView.innerHTML = UI.renderArquivoPerdido();
   } else if (state.route === "caderno") {
+    syncDocumentMeta(null);
     backgrounds.setMode("stars");
     syncBackgroundUI("stars");
     appView.innerHTML = UI.renderCaderno();
   } else if (state.route === "sobre") {
+    syncDocumentMeta(null);
     backgrounds.setMode("stars");
     syncBackgroundUI("stars");
     appView.innerHTML = UI.renderSobreContato();
@@ -183,7 +291,15 @@ function render() {
 
 function navigate(route, extra = {}) {
   state.route = route;
-  if (extra.storyId) state.activeStoryId = extra.storyId;
+  if (extra.storyId) {
+    state.activeStoryId = extra.storyId;
+  } else if (route !== "story-reader") {
+    state.activeStoryId = null;
+  }
+
+  if (!extra.skipHistory) {
+    syncUrl(state.route, state.activeStoryId, Boolean(extra.replace));
+  }
 
   const nav = document.getElementById("site-nav");
   const toggle = document.getElementById("menu-toggle");
@@ -220,7 +336,6 @@ function updateReadingProgress() {
   }
 }
 
-/* ===== SELEÇÃO LIVRE DE FRASE PARA CARTÃO PNG ===== */
 function hideSelectionPopover() {
   if (selectionPopover) selectionPopover.hidden = true;
 }
@@ -278,7 +393,6 @@ function checkTextSelection() {
 document.addEventListener("mouseup", () => setTimeout(checkTextSelection, 20));
 document.addEventListener("touchend", () => setTimeout(checkTextSelection, 60));
 
-/* ===== MODAL DE CARTÃO PNG & ANOTAÇÃO ===== */
 function openQuoteModal(quote, source) {
   state.pendingQuote = { quote, source };
   document.getElementById("marginalia-note-input").value = "";
@@ -290,9 +404,17 @@ function closeQuoteModal() {
   document.getElementById("quote-modal").hidden = true;
 }
 
-/* ===== DELEGAÇÃO GLOBAL DE CLIQUES ===== */
+async function copyStoryLink(storyId) {
+  const shareUrl = buildShareUrl("story-reader", storyId);
+  try {
+    await navigator.clipboard.writeText(shareUrl);
+    showToast("Link direto do conto copiado.");
+  } catch {
+    showToast(shareUrl);
+  }
+}
+
 document.addEventListener("click", (e) => {
-  // Menu hambúrguer mobile
   if (e.target.closest("#menu-toggle")) {
     const toggle = document.getElementById("menu-toggle");
     const nav = document.getElementById("site-nav");
@@ -302,7 +424,6 @@ document.addEventListener("click", (e) => {
     return;
   }
 
-  // Botões da barra flutuante de frase selecionada
   if (e.target.closest("#btn-quote-selection")) {
     storage.addMarginalia(
       state.selectedSnippet.quote,
@@ -324,7 +445,6 @@ document.addEventListener("click", (e) => {
     return;
   }
 
-  // Dock de áudio e fundo
   if (e.target.closest("#dock-toggle")) {
     const toggle = document.getElementById("dock-toggle");
     const panel = document.getElementById("dock-panel");
@@ -349,7 +469,6 @@ document.addEventListener("click", (e) => {
     return;
   }
 
-  // Troca de estilo do cartão PNG (Vinho / Papel / Ébano)
   const cardThemeBtn = e.target.closest("[data-card-theme]");
   if (cardThemeBtn) {
     state.cardTheme = cardThemeBtn.getAttribute("data-card-theme");
@@ -367,7 +486,6 @@ document.addEventListener("click", (e) => {
     return;
   }
 
-  // Navegação por rota
   const routeEl = e.target.closest("[data-route]");
   if (routeEl) {
     e.preventDefault();
@@ -375,7 +493,6 @@ document.addEventListener("click", (e) => {
     return;
   }
 
-  // Ações
   const actionEl = e.target.closest("[data-action]");
   if (!actionEl) return;
 
@@ -383,6 +500,9 @@ document.addEventListener("click", (e) => {
 
   if (action === "open-story") {
     navigate("story-reader", { storyId: actionEl.getAttribute("data-id") });
+  } else if (action === "copy-story-link") {
+    const storyId = actionEl.getAttribute("data-id") || state.activeStoryId;
+    if (storyId) copyStoryLink(storyId);
   } else if (action === "set-surface") {
     storage.setReaderPrefs({ surface: actionEl.getAttribute("data-surface") });
     render();
@@ -436,7 +556,6 @@ document.addEventListener("click", (e) => {
     if (!topCard) return;
     topCard.classList.add("is-shuffling");
     setTimeout(() => {
-      // Avança apenas dentro dos poemas atualmente filtrados
       const visibleIds = Array.from(
         document.querySelectorAll(".stack-card"),
       ).map((c) => c.getAttribute("data-poem-id"));
@@ -506,12 +625,10 @@ document.addEventListener("click", (e) => {
   }
 });
 
-// Volume da trilha MP3
 document.getElementById("ambient-volume")?.addEventListener("input", (e) => {
   audioPlayer.setVolume(e.target.value);
 });
 
-// Controles do Modal
 document
   .getElementById("quote-modal-close")
   ?.addEventListener("click", closeQuoteModal);
@@ -544,19 +661,22 @@ document.getElementById("btn-download-card")?.addEventListener("click", () => {
 
 window.addEventListener("scroll", updateReadingProgress, { passive: true });
 
-// Inicialização com suporte a hash na URL
-const initialHash = window.location.hash.replace("#", "").split("/")[0];
-const validRoutes = [
-  "salao",
-  "contos",
-  "poemas",
-  "obras",
-  "universo",
-  "arquivo",
-  "caderno",
-  "sobre",
-];
-if (validRoutes.includes(initialHash)) {
-  state.route = initialHash;
-}
+window.addEventListener("popstate", () => {
+  const parsed = parseLocation();
+  state.route = parsed.route;
+  state.activeStoryId = parsed.storyId;
+  render();
+});
+
+window.addEventListener("hashchange", () => {
+  const parsed = parseLocation();
+  state.route = parsed.route;
+  state.activeStoryId = parsed.storyId;
+  render();
+});
+
+const initialLocation = parseLocation();
+state.route = initialLocation.route;
+state.activeStoryId = initialLocation.storyId;
+syncUrl(state.route, state.activeStoryId, true);
 render();
